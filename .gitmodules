@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/kakashinho/typescript-crud.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/kakashinho/typescript-react-next.git
